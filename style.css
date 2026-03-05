@@ -1,0 +1,14 @@
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+img{
+    margin-top:20px;
+}
+
+p{
+    width: 500px;
+    margin:auto;
+    line-height:1.5;
+}
